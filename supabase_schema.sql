@@ -1,0 +1,4 @@
+-- Draftroom schema entry point.
+-- Apply the versioned SQL under supabase/migrations with "supabase db push"
+-- for a dedicated hosted project or "supabase start" for a new local stack.
+-- See ARCHITECTURE.md for the reference schema and existing-data boundary.
